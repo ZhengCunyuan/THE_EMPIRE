@@ -1,0 +1,8 @@
+/dist/assets/
+/dist/models/
+/dist/vendor/
+/build/
+__pycache__/
+.env
+.env.*
+*.log
